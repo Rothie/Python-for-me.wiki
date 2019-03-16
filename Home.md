@@ -4,3 +4,15 @@ This is for any new fun projects that I am starting. Feel free to let me know if
 Welcome all comments 👍 
 
 Happy to collab on new projects as well! 
+
+----             ----     -----  ------------------  ------------   ----          ----
+\   \           /   /    |     | |                |  |           | |    |        |    |
+ \   \         /   /     |     | -------    -------
+  \   \       /   /      |     |       |    |
+   \   \     /   /       |     |       |    |
+    \   \   /   /        |     |       |    |
+     \   \ /   /         |     |
+      \       /          |     |
+       \     /		 |     |
+        \   /		 |     |
+         \ / 		  -----
